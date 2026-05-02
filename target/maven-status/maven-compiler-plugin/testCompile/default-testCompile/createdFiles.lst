@@ -1,0 +1,5 @@
+com/company/repository/EmployeeRepositoryTest.class
+com/company/CompanyManagementApplicationTests.class
+com/company/repository/DepartmentRepositoryTest.class
+com/company/service/DepartmentServiceTest.class
+com/company/service/EmployeeServiceTest.class
